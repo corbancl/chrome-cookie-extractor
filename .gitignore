@@ -1,0 +1,13 @@
+# 忽略 Python 临时文件
+__pycache__/
+*.pyc
+*.pyo
+make_icons.py
+generate_icons.js
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 数据目录
+.workbuddy/
